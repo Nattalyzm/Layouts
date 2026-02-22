@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: grid;
+    height: 100vh;
+
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 80px 200px 200px 120px;
+    grid-template-areas: 
+    "header header header"
+    "b11 b2 b3"
+    "b12 b2 b3"
+    "footer footer footer";
+    gap: 10px;
+}
+
+.item {
+    background-color: gray;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header {
+    grid-area: header;
+}
+
+.b11 {
+    grid-area: b11;
+}
+
+.b12 {
+    grid-area: b12;
+}
+
+.b2 {
+    grid-area: b2;
+}
+
+.b3 {
+    grid-area: b3;
+}
+
+.footer {
+    grid-area: footer;
+}
